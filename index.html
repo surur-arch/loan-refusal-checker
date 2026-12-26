@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en-NG">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' file:; style-src 'self' file:; img-src data:; connect-src 'none'; form-action 'none'; base-uri 'none'">
+<title>Loan Refusal Checker: Nigeria</title>
+<meta name="description" content="Refused a loan by a machine in Nigeria? Answer seven questions, see what the law gives you, and take away a letter asking for a human review and the reasons.">
+<meta property="og:title" content="Refused a loan by a machine? Ask for a person.">
+<meta property="og:description" content="Seven questions, the Nigerian law that applies, and a letter to the lender.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230b5a42'/%3E%3Cpath d='M9 8h14M9 14h14M9 20h8' stroke='white' stroke-width='2.6' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#case">Skip to the questions</a>
+
+<header class="top">
+  <div class="wrap hero">
+    <div>
+      <p class="name">Loan Refusal Checker, Nigeria</p>
+      <h1>Refused a loan by a machine? Ask for a person.</h1>
+      <p class="lead">Nigeria's Data Protection Act protects people from decisions made by machine alone. Answer seven questions to see what the law gives you and where it runs out. You leave with a letter to the lender.</p>
+      <p class="row">
+        <a class="btn" href="#case">Check my case</a>
+        <button type="button" class="btn quiet" id="example">Show me an example</button>
+      </p>
+      <p class="small">Nothing you type leaves this page.</p>
+    </div>
+    <div class="phone" aria-hidden="true">
+      <p class="from">Lender</p>
+      <p class="msg in">Dear customer, we are unable to offer you a loan at this time.</p>
+      <p class="msg out">Who decided?</p>
+      <p class="msg out">And why?</p>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+  <noscript><p class="warn">This page needs JavaScript to work out your answer. It runs on your own device and sends nothing.</p></noscript>
+
+  <section id="case" class="case" aria-labelledby="case-h">
+    <div>
+      <h2 id="case-h">Your case</h2>
+      <form id="questions" autocomplete="off"></form>
+    </div>
+    <aside id="status" class="status" aria-live="polite"></aside>
+  </section>
+
+  <div id="results" hidden>
+    <section id="stand" aria-labelledby="stand-h">
+      <h2 id="stand-h">Where you stand</h2>
+      <p class="intro" id="tally"></p>
+      <ul class="findings" id="findings"></ul>
+    </section>
+
+    <section id="letter" aria-labelledby="letter-h">
+      <h2 id="letter-h">Your letter</h2>
+      <p class="intro">Fill in what you like. The letter changes as you type, and the notes in the margin show what each part rests on. The notes are not part of the letter.</p>
+      <div class="desk">
+        <form id="details" class="details" autocomplete="off">
+          <label for="d-name">Your name</label>
+          <input id="d-name" name="name" type="text">
+          <label for="d-contact">Your address, phone or email</label>
+          <input id="d-contact" name="contact" type="text">
+          <label for="d-lender">Name of the lender</label>
+          <input id="d-lender" name="lender" type="text">
+          <label for="d-ref">Application reference, if any</label>
+          <input id="d-ref" name="ref" type="text">
+          <label for="d-decided">Date of the decision</label>
+          <input id="d-decided" name="decided" type="date">
+          <label for="d-facts">What should the reviewer know?</label>
+          <textarea id="d-facts" name="facts" rows="5" aria-describedby="facts-hint"></textarea>
+          <p class="hint" id="facts-hint">For example, a loan you have repaid, or an entry that is wrong.</p>
+        </form>
+        <div>
+          <div class="tools">
+            <button type="button" class="btn" id="copy">Copy the letter</button>
+            <button type="button" class="btn quiet" id="save">Download</button>
+            <button type="button" class="btn quiet" id="print">Print</button>
+            <button type="button" class="btn quiet" id="edit">Edit the words</button>
+            <span id="said" role="status"></span>
+          </div>
+          <div class="paper" id="paper"></div>
+          <div id="editor" hidden>
+            <p class="hint" id="edit-hint">Your answers no longer change the words while you edit.</p>
+            <textarea id="edited" class="paper-text" aria-label="Edit the letter" aria-describedby="edit-hint" rows="34"></textarea>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="next" aria-labelledby="next-h">
+      <h2 id="next-h">What happens next</h2>
+      <p class="intro">Working days here leave out weekends but not public holidays, so a true date may be later.</p>
+      <ol class="steps" id="steps"></ol>
+      <p><button type="button" class="btn quiet" id="again">Start again</button></p>
+    </section>
+  </div>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <div>
+      <h2>About this page</h2>
+      <p>Made by Abdulrahman Nurudeen Surur, final-year LL.B student, Faculty of Law, University of Ilorin. The reasoning comes from my article, <a href="https://www.academia.edu/184158518/AUTOMATED_CREDIT_DECISIONS_AND_THE_RIGHT_TO_HUMAN_REVIEW_UNDER_THE_NIGERIA_DATA_PROTECTION_ACT_2023">Automated Credit Decisions and the Right to Human Review under the Nigeria Data Protection Act 2023</a>.</p>
+      <p>Contact me at <a href="mailto:abdulrahmansurur21@gmail.com">abdulrahmansurur21@gmail.com</a> or <a href="tel:+2347049893980">07049893980</a>.</p>
+      <p>The law is stated as at 13 December 2026. This is general information and not legal advice. On that date I had found no Nigerian judgment that applied section 37 to a refusal of credit.</p>
+    </div>
+    <div>
+      <h2>Sources</h2>
+      <ul>
+        <li>Nigeria Data Protection Act, 2023 (Act No 37)</li>
+        <li>Credit Reporting Act, 2017</li>
+        <li><a href="https://ndpc.gov.ng/wp-content/uploads/2025/07/NDP-ACT-GAID-2025-MARCH-20TH.pdf">General Application and Implementation Directive (2025)</a>, Nigeria Data Protection Commission (NDPC)</li>
+        <li><a href="https://www.cbn.gov.ng/Out/2019/CCD/CBN%20Consumer%20Protection%20Regulations.pdf">Consumer Protection Regulations (2019)</a>, Central Bank of Nigeria</li>
+        <li><a href="https://fccpc.gov.ng/wp-content/uploads/2025/08/DIGITAL-CONSUMER-LENDING-2025-LATEST.pdf">Digital, Electronic, Online, or Non-Traditional Consumer Lending Regulations (2025)</a>, Federal Competition and Consumer Protection Commission (FCCPC)</li>
+        <li><a href="https://fccpc.gov.ng/wp-content/uploads/2025/11/DEON-Consumer-Lending-Guidelines-2025.pdf">Consumer Lending Guidelines (2025)</a>, FCCPC</li>
+      </ul>
+    </div>
+  </div>
+</footer>
+
+<pre id="printcopy" aria-hidden="true"></pre>
+<script src="rules.js"></script>
+<script src="page.js"></script>
+</body>
+</html>
